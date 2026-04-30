@@ -1,0 +1,45 @@
+/* 1. 전체 배경 설정 */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.container {
+    background-color: tomato; /* 배경색 조건 */
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* 가로 중앙 */
+    align-items: center;     /* 세로 중앙 */
+}
+
+/* 2. 중앙 큰 사각형 */
+.box {
+    width: 200px;  /* 가로 200px 조건 */
+    height: 200px; /* 세로 200px 조건 */
+    background-color: wheat; /* 내부 색상 조건 */
+    padding: 20px; /* 패딩 20px 조건 */
+    box-sizing: border-box; /* 패딩이 크기에 영향 안 주게 함 */
+    
+    /* 안의 자식들을 세로로 정렬 */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* 요소 간 간격을 일정하게 */
+    align-items: center;
+}
+
+/* 3. 안의 작은 사각형들 */
+.item {
+    background-color: teal; /* 작은 사각형 색상 조건 */
+}
+
+.small {
+    width: 40px;
+    height: 40px;
+}
+
+.bar {
+    width: 100%;   /* 가로로 길게 */
+    height: 50px;
+    border: 2px dashed white; /* 이미지의 점선 느낌 표현 */
+}
